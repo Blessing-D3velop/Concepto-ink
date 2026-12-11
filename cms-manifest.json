@@ -1,0 +1,1981 @@
+{
+"pages": {
+"site": "Header & Footer (every page)",
+"home": "Home",
+"tattoo": "Tattoos page",
+"piercing": "Piercings page",
+"beauty": "Beauty page",
+"gallery": "Gallery page",
+"about": "About page",
+"contact": "Contact page",
+"booking": "Booking page",
+"success": "Booking success page",
+"policies": "Policies page",
+"refund": "Refund policy page",
+"terms": "Terms & Conditions page",
+"privacy": "Privacy policy page",
+"notfound": "404 (page not found)"
+},
+"entries": [
+{
+"key": "nav.link1",
+"page": "site",
+"group": "Menu",
+"kind": "text",
+"label": "Menu link: Home",
+"default": "Home"
+},
+{
+"key": "nav.link2",
+"page": "site",
+"group": "Menu",
+"kind": "text",
+"label": "Menu link: Tattoos",
+"default": "Tattoos"
+},
+{
+"key": "nav.link3",
+"page": "site",
+"group": "Menu",
+"kind": "text",
+"label": "Menu link: Piercings",
+"default": "Piercings"
+},
+{
+"key": "nav.link4",
+"page": "site",
+"group": "Menu",
+"kind": "text",
+"label": "Menu link: Beauty",
+"default": "Beauty"
+},
+{
+"key": "nav.link5",
+"page": "site",
+"group": "Menu",
+"kind": "text",
+"label": "Menu link: Gallery",
+"default": "Gallery"
+},
+{
+"key": "nav.link6",
+"page": "site",
+"group": "Menu",
+"kind": "text",
+"label": "Menu link: About",
+"default": "About"
+},
+{
+"key": "nav.link7",
+"page": "site",
+"group": "Menu",
+"kind": "text",
+"label": "Menu link: Contact",
+"default": "Contact"
+},
+{
+"key": "nav.link8",
+"page": "site",
+"group": "Menu",
+"kind": "text",
+"label": "Menu link: Policies",
+"default": "Policies"
+},
+{
+"key": "nav.book",
+"page": "site",
+"group": "Menu",
+"kind": "text",
+"label": "Menu button: Book Now",
+"default": "Book Now"
+},
+{
+"key": "footer.01",
+"page": "site",
+"group": "Footer",
+"kind": "text",
+"label": "P: Where art meets identity. Tattoos, piercings, b…",
+"default": "Where art meets identity. Tattoos, piercings, body art and beauty experiences created around you."
+},
+{
+"key": "footer.02",
+"page": "site",
+"group": "Footer",
+"kind": "text",
+"label": "H3: QUICK LINKS",
+"default": "QUICK LINKS"
+},
+{
+"key": "footer.03",
+"page": "site",
+"group": "Footer",
+"kind": "text",
+"label": "A: Home",
+"default": "Home"
+},
+{
+"key": "footer.04",
+"page": "site",
+"group": "Footer",
+"kind": "text",
+"label": "A: About",
+"default": "About"
+},
+{
+"key": "footer.05",
+"page": "site",
+"group": "Footer",
+"kind": "text",
+"label": "A: Gallery",
+"default": "Gallery"
+},
+{
+"key": "footer.06",
+"page": "site",
+"group": "Footer",
+"kind": "text",
+"label": "A: Contact",
+"default": "Contact"
+},
+{
+"key": "footer.07",
+"page": "site",
+"group": "Footer",
+"kind": "text",
+"label": "A: Book Now",
+"default": "Book Now"
+},
+{
+"key": "footer.08",
+"page": "site",
+"group": "Footer",
+"kind": "text",
+"label": "H3: SERVICES",
+"default": "SERVICES"
+},
+{
+"key": "footer.09",
+"page": "site",
+"group": "Footer",
+"kind": "text",
+"label": "A: Tattooing",
+"default": "Tattooing"
+},
+{
+"key": "footer.10",
+"page": "site",
+"group": "Footer",
+"kind": "text",
+"label": "A: Piercing",
+"default": "Piercing"
+},
+{
+"key": "footer.11",
+"page": "site",
+"group": "Footer",
+"kind": "text",
+"label": "A: Brows & PMU",
+"default": "Brows & PMU"
+},
+{
+"key": "footer.12",
+"page": "site",
+"group": "Footer",
+"kind": "text",
+"label": "A: Lips & Lashes",
+"default": "Lips & Lashes"
+},
+{
+"key": "footer.13",
+"page": "site",
+"group": "Footer",
+"kind": "text",
+"label": "H3: VISIT US",
+"default": "VISIT US"
+},
+{
+"key": "footer.14",
+"page": "site",
+"group": "Footer",
+"kind": "text",
+"label": "SPAN: WhatsApp Us",
+"default": "WhatsApp Us"
+},
+{
+"key": "footer.15",
+"page": "site",
+"group": "Footer",
+"kind": "text",
+"label": "P: © 2026 Concepto Ink. All Rights Reserved.",
+"default": "© 2026 Concepto Ink. All Rights Reserved."
+},
+{
+"key": "footer.16",
+"page": "site",
+"group": "Footer",
+"kind": "text",
+"label": "P: Tattoos • Piercings • Beauty • Body Art",
+"default": "Tattoos • Piercings • Beauty • Body Art"
+},
+{
+"key": "site.logo",
+"page": "site",
+"group": "Logo",
+"kind": "image",
+"label": "Logo (header, footer)",
+"default": "images/logo.jpeg"
+},
+{
+"key": "home.01",
+"page": "home",
+"group": "Art That Defines You",
+"kind": "text",
+"label": "SPAN: TATTOO · PIERCING · BEAUTY STUDIO — JOHANNESBURG",
+"default": "TATTOO · PIERCING · BEAUTY STUDIO — JOHANNESBURG"
+},
+{
+"key": "home.02",
+"page": "home",
+"group": "Art That Defines You",
+"kind": "text",
+"label": "H1: Art That Defines You",
+"default": "Art That Defines You"
+},
+{
+"key": "home.03",
+"page": "home",
+"group": "Art That Defines You",
+"kind": "text",
+"label": "P: Where creativity, beauty and self-expression co…",
+"default": "Where creativity, beauty and self-expression come together — in a private Johannesburg studio built entirely around you."
+},
+{
+"key": "home.04",
+"page": "home",
+"group": "Art That Defines You",
+"kind": "text",
+"label": "SPAN: TATTOOS",
+"default": "TATTOOS"
+},
+{
+"key": "home.05",
+"page": "home",
+"group": "Art That Defines You",
+"kind": "text",
+"label": "H2: Ink Your Story",
+"default": "Ink Your Story"
+},
+{
+"key": "home.06",
+"page": "home",
+"group": "Art That Defines You",
+"kind": "text",
+"label": "P: Custom tattoos and body art crafted around your…",
+"default": "Custom tattoos and body art crafted around your vision."
+},
+{
+"key": "home.07",
+"page": "home",
+"group": "Art That Defines You",
+"kind": "text",
+"label": "SPAN: Explore Tattoos",
+"default": "Explore Tattoos"
+},
+{
+"key": "home.08",
+"page": "home",
+"group": "Art That Defines You",
+"kind": "text",
+"label": "SPAN: PIERCINGS",
+"default": "PIERCINGS"
+},
+{
+"key": "home.09",
+"page": "home",
+"group": "Art That Defines You",
+"kind": "text",
+"label": "H2: Pierced With Purpose",
+"default": "Pierced With Purpose"
+},
+{
+"key": "home.10",
+"page": "home",
+"group": "Art That Defines You",
+"kind": "text",
+"label": "P: Ear, face and body piercings — professional and…",
+"default": "Ear, face and body piercings — professional and hygienic."
+},
+{
+"key": "home.11",
+"page": "home",
+"group": "Art That Defines You",
+"kind": "text",
+"label": "SPAN: Explore Piercings",
+"default": "Explore Piercings"
+},
+{
+"key": "home.12",
+"page": "home",
+"group": "Art That Defines You",
+"kind": "text",
+"label": "SPAN: BEAUTY",
+"default": "BEAUTY"
+},
+{
+"key": "home.13",
+"page": "home",
+"group": "Art That Defines You",
+"kind": "text",
+"label": "H2: Reveal Your Beauty",
+"default": "Reveal Your Beauty"
+},
+{
+"key": "home.14",
+"page": "home",
+"group": "Art That Defines You",
+"kind": "text",
+"label": "P: Brows, lips, lashes and permanent make-up made …",
+"default": "Brows, lips, lashes and permanent make-up made for you."
+},
+{
+"key": "home.15",
+"page": "home",
+"group": "Art That Defines You",
+"kind": "text",
+"label": "SPAN: Explore Beauty",
+"default": "Explore Beauty"
+},
+{
+"key": "home.16",
+"page": "home",
+"group": "Art That Defines You",
+"kind": "text",
+"label": "SPAN: Hygienic & Licensed Studio",
+"default": "Hygienic & Licensed Studio"
+},
+{
+"key": "home.17",
+"page": "home",
+"group": "Art That Defines You",
+"kind": "text",
+"label": "SPAN: Private Johannesburg Location",
+"default": "Private Johannesburg Location"
+},
+{
+"key": "home.18",
+"page": "home",
+"group": "Art That Defines You",
+"kind": "text",
+"label": "SPAN: Book In Minutes",
+"default": "Book In Minutes"
+},
+{
+"key": "home.19",
+"page": "home",
+"group": "Art That Defines You",
+"kind": "text",
+"label": "A: View Gallery",
+"default": "View Gallery"
+},
+{
+"key": "home.20",
+"page": "home",
+"group": "Art That Defines You",
+"kind": "text",
+"label": "A: About Concepto Ink",
+"default": "About Concepto Ink"
+},
+{
+"key": "home.21",
+"page": "home",
+"group": "Art That Defines You",
+"kind": "text",
+"label": "A: Visit Us",
+"default": "Visit Us"
+},
+{
+"key": "home.22",
+"page": "home",
+"group": "Art That Defines You",
+"kind": "text",
+"label": "A: Book Now",
+"default": "Book Now"
+},
+{
+"key": "home.23",
+"page": "home",
+"group": "Tattoo, piercing & beauty studio in O…",
+"kind": "text",
+"label": "SPAN: THE STUDIO",
+"default": "THE STUDIO"
+},
+{
+"key": "home.24",
+"page": "home",
+"group": "Tattoo, piercing & beauty studio in O…",
+"kind": "html",
+"label": "H2: Tattoo, piercing & beauty studio in Orange Grov…",
+"default": "Tattoo, piercing & beauty studio in <span>Orange Grove, Johannesburg</span>"
+},
+{
+"key": "home.25",
+"page": "home",
+"group": "Tattoo, piercing & beauty studio in O…",
+"kind": "text",
+"label": "P: Concepto Ink is a private studio at 48 1st Stre…",
+"default": "Concepto Ink is a private studio at 48 1st Street, Orange Grove (Fairwood), Johannesburg, built around you, your safety and your aesthetic goals. Every price is listed online, and you can secure your slot with a R200 booking fee that is deducted from your final price."
+},
+{
+"key": "home.26",
+"page": "home",
+"group": "Tattoo, piercing & beauty studio in O…",
+"kind": "html",
+"label": "H3: Custom tattoos in Johannesburg",
+"default": "<a href=\"tattoos.html\">Custom tattoos in Johannesburg</a>"
+},
+{
+"key": "home.27",
+"page": "home",
+"group": "Tattoo, piercing & beauty studio in O…",
+"kind": "html",
+"label": "P: Priced by size or booked by the session — fine …",
+"default": "Priced by size or booked by the session — fine line, black & grey, script lettering, minimalist, ornamental, realism, portraits and cover-ups. <a href=\"tattoos.html\">See tattoo prices</a>."
+},
+{
+"key": "home.28",
+"page": "home",
+"group": "Tattoo, piercing & beauty studio in O…",
+"kind": "html",
+"label": "H3: Ear, face & body piercing",
+"default": "<a href=\"piercings.html\">Ear, face & body piercing</a>"
+},
+{
+"key": "home.29",
+"page": "home",
+"group": "Tattoo, piercing & beauty studio in O…",
+"kind": "html",
+"label": "P: Lobes, helix, tragus, daith and conch, nostril …",
+"default": "Lobes, helix, tragus, daith and conch, nostril and septum, navel and more, with prices listed up front from R250. <a href=\"piercings.html\">See piercing prices</a>."
+},
+{
+"key": "home.30",
+"page": "home",
+"group": "Tattoo, piercing & beauty studio in O…",
+"kind": "html",
+"label": "H3: Microblading, lip blush & lashes",
+"default": "<a href=\"beauty.html\">Microblading, lip blush & lashes</a>"
+},
+{
+"key": "home.31",
+"page": "home",
+"group": "Tattoo, piercing & beauty studio in O…",
+"kind": "html",
+"label": "P: Microblading, ombré powder and combo brows, lip…",
+"default": "Microblading, ombré powder and combo brows, lip blush, brow lamination, lash lifts and tints. PMU brow treatments include a 6–8 week perfecting session. <a href=\"beauty.html\">See beauty prices</a>."
+},
+{
+"key": "home.32",
+"page": "home",
+"group": "Tattoo, piercing & beauty studio in O…",
+"kind": "html",
+"label": "P: Open Monday–Saturday 9:00 AM – 7:00 PM and Sund…",
+"default": "Open Monday–Saturday 9:00 AM – 7:00 PM and Sunday 10:00 AM – 5:30 PM · <a href=\"contact.html\">Directions & contact</a> · <a href=\"gallery.html\">View our work</a>"
+},
+{
+"key": "home.33",
+"page": "home",
+"group": "Frequently asked questions",
+"kind": "text",
+"label": "SPAN: GOOD TO KNOW",
+"default": "GOOD TO KNOW"
+},
+{
+"key": "home.34",
+"page": "home",
+"group": "Frequently asked questions",
+"kind": "html",
+"label": "H2: Frequently asked questions",
+"default": "Frequently asked <span>questions</span>"
+},
+{
+"key": "home.hero.bg",
+"page": "home",
+"group": "Hero",
+"kind": "bg",
+"label": "Home page main background photo",
+"default": "images/home.jpeg"
+},
+{
+"key": "home.bg1",
+"page": "home",
+"group": "Art That Defines You",
+"kind": "bg",
+"label": "Background image: card image",
+"default": "images/tattoo.jpeg"
+},
+{
+"key": "home.bg2",
+"page": "home",
+"group": "Art That Defines You",
+"kind": "bg",
+"label": "Background image: card image",
+"default": "images/piercing.jpeg"
+},
+{
+"key": "home.bg3",
+"page": "home",
+"group": "Art That Defines You",
+"kind": "bg",
+"label": "Background image: card image",
+"default": "images/beauty.jpeg"
+},
+{
+"key": "seo.home.title",
+"page": "home",
+"group": "Google / browser tab (SEO)",
+"kind": "seo",
+"label": "Page title (browser tab and Google)",
+"default": "Concepto Ink | Tattoo, Piercing & Beauty Studio in Johannesburg"
+},
+{
+"key": "seo.home.description",
+"page": "home",
+"group": "Google / browser tab (SEO)",
+"kind": "seo",
+"label": "Page description (shown under the title in Google)",
+"default": "Custom tattoos, ear, face & body piercings and permanent brows, lips & lashes in a private Orange Grove studio, Johannesburg. See prices and book online."
+},
+{
+"key": "tattoo.01",
+"page": "tattoo",
+"group": "Your Skin. Your Story.",
+"kind": "text",
+"label": "SPAN: CONCEPTO INK TATTOO STUDIO · JOHANNESBURG",
+"default": "CONCEPTO INK TATTOO STUDIO · JOHANNESBURG"
+},
+{
+"key": "tattoo.02",
+"page": "tattoo",
+"group": "Your Skin. Your Story.",
+"kind": "html",
+"label": "H1: Your Skin. Your Story.",
+"default": "Your Skin. <span>Your Story.</span>"
+},
+{
+"key": "tattoo.03",
+"page": "tattoo",
+"group": "Your Skin. Your Story.",
+"kind": "text",
+"label": "P: Custom tattoos in Johannesburg, designed around…",
+"default": "Custom tattoos in Johannesburg, designed around your vision and built to last. Tap a category below to see full pricing."
+},
+{
+"key": "tattoo.04",
+"page": "tattoo",
+"group": "Your Skin. Your Story.",
+"kind": "text",
+"label": "A: Book Now",
+"default": "Book Now"
+},
+{
+"key": "tattoo.05",
+"page": "tattoo",
+"group": "Your Skin. Your Story.",
+"kind": "text",
+"label": "A: View Gallery",
+"default": "View Gallery"
+},
+{
+"key": "tattoo.06",
+"page": "tattoo",
+"group": "Choose a category",
+"kind": "text",
+"label": "SPAN: TAP TO SEE PRICING",
+"default": "TAP TO SEE PRICING"
+},
+{
+"key": "tattoo.07",
+"page": "tattoo",
+"group": "Choose a category",
+"kind": "html",
+"label": "H2: Choose a category",
+"default": "Choose a <span>category</span>"
+},
+{
+"key": "tattoo.08",
+"page": "tattoo",
+"group": "Choose a category",
+"kind": "text",
+"label": "P: Every category opens its full price list right …",
+"default": "Every category opens its full price list right here — no scrolling through tabs."
+},
+{
+"key": "tattoo.09",
+"page": "tattoo",
+"group": "Take care. Keep your art.",
+"kind": "text",
+"label": "SPAN: CONCEPTO INK AFTERCARE",
+"default": "CONCEPTO INK AFTERCARE"
+},
+{
+"key": "tattoo.10",
+"page": "tattoo",
+"group": "Take care. Keep your art.",
+"kind": "html",
+"label": "H2: Take care. Keep your art.",
+"default": "Take care. <span>Keep your art.</span>"
+},
+{
+"key": "tattoo.11",
+"page": "tattoo",
+"group": "Take care. Keep your art.",
+"kind": "text",
+"label": "P: Your tattoo is a fresh piece of artwork that ne…",
+"default": "Your tattoo is a fresh piece of artwork that needs proper care while it heals. Follow these steps to protect it."
+},
+{
+"key": "tattoo.12",
+"page": "tattoo",
+"group": "Frequently asked questions",
+"kind": "text",
+"label": "SPAN: GOOD TO KNOW",
+"default": "GOOD TO KNOW"
+},
+{
+"key": "tattoo.13",
+"page": "tattoo",
+"group": "Frequently asked questions",
+"kind": "html",
+"label": "H2: Frequently asked questions",
+"default": "Frequently asked <span>questions</span>"
+},
+{
+"key": "tattoo.14",
+"page": "tattoo",
+"group": "Page Section Section Bg",
+"kind": "text",
+"label": "SPAN: READY FOR YOUR NEXT PIECE?",
+"default": "READY FOR YOUR NEXT PIECE?"
+},
+{
+"key": "tattoo.15",
+"page": "tattoo",
+"group": "Page Section Section Bg",
+"kind": "html",
+"label": "H3: Let's create something meaningful.",
+"default": "Let's create something <em style=\"color:var(--gold-light);font-style:normal;\">meaningful.</em>"
+},
+{
+"key": "tattoo.16",
+"page": "tattoo",
+"group": "Page Section Section Bg",
+"kind": "text",
+"label": "A: WhatsApp Us",
+"default": "WhatsApp Us"
+},
+{
+"key": "tattoo.bg1",
+"page": "tattoo",
+"group": "Your Skin. Your Story.",
+"kind": "bg",
+"label": "Background image: service hero bg",
+"default": "images/tattoo-hero.jpeg"
+},
+{
+"key": "seo.tattoo.title",
+"page": "tattoo",
+"group": "Google / browser tab (SEO)",
+"kind": "seo",
+"label": "Page title (browser tab and Google)",
+"default": "Custom Tattoos Johannesburg | Prices from R350 | Concepto Ink"
+},
+{
+"key": "seo.tattoo.description",
+"page": "tattoo",
+"group": "Google / browser tab (SEO)",
+"kind": "seo",
+"label": "Page description (shown under the title in Google)",
+"default": "Custom tattoos in Orange Grove, Johannesburg — fine line, realism, script and cover-ups. Tattoo prices from R350, sessions from R1,000. Book online."
+},
+{
+"key": "piercing.01",
+"page": "piercing",
+"group": "Pierced With Purpose.",
+"kind": "text",
+"label": "SPAN: CONCEPTO INK PIERCING STUDIO · JOHANNESBURG",
+"default": "CONCEPTO INK PIERCING STUDIO · JOHANNESBURG"
+},
+{
+"key": "piercing.02",
+"page": "piercing",
+"group": "Pierced With Purpose.",
+"kind": "html",
+"label": "H1: Pierced With Purpose.",
+"default": "Pierced With <span>Purpose.</span>"
+},
+{
+"key": "piercing.03",
+"page": "piercing",
+"group": "Pierced With Purpose.",
+"kind": "text",
+"label": "P: Ear, face and body piercing in Johannesburg, do…",
+"default": "Ear, face and body piercing in Johannesburg, done with sterile, single-use equipment and a steady hand. Tap a category below to see full pricing."
+},
+{
+"key": "piercing.04",
+"page": "piercing",
+"group": "Pierced With Purpose.",
+"kind": "text",
+"label": "A: Book Now",
+"default": "Book Now"
+},
+{
+"key": "piercing.05",
+"page": "piercing",
+"group": "Pierced With Purpose.",
+"kind": "text",
+"label": "A: View Gallery",
+"default": "View Gallery"
+},
+{
+"key": "piercing.06",
+"page": "piercing",
+"group": "Choose a placement",
+"kind": "text",
+"label": "SPAN: TAP TO SEE PRICING",
+"default": "TAP TO SEE PRICING"
+},
+{
+"key": "piercing.07",
+"page": "piercing",
+"group": "Choose a placement",
+"kind": "html",
+"label": "H2: Choose a placement",
+"default": "Choose a <span>placement</span>"
+},
+{
+"key": "piercing.08",
+"page": "piercing",
+"group": "Choose a placement",
+"kind": "text",
+"label": "P: Every category opens its full price list right …",
+"default": "Every category opens its full price list right here — no scrolling required."
+},
+{
+"key": "piercing.09",
+"page": "piercing",
+"group": "Hygiene, always first.",
+"kind": "text",
+"label": "SPAN: WHY CONCEPTO INK",
+"default": "WHY CONCEPTO INK"
+},
+{
+"key": "piercing.10",
+"page": "piercing",
+"group": "Hygiene, always first.",
+"kind": "html",
+"label": "H2: Hygiene, always first.",
+"default": "Hygiene, <span>always first.</span>"
+},
+{
+"key": "piercing.11",
+"page": "piercing",
+"group": "Hygiene, always first.",
+"kind": "text",
+"label": "H3: Single-Use Needles",
+"default": "Single-Use Needles"
+},
+{
+"key": "piercing.12",
+"page": "piercing",
+"group": "Hygiene, always first.",
+"kind": "text",
+"label": "P: Every piercing uses a sterile, single-use needl…",
+"default": "Every piercing uses a sterile, single-use needle — opened in front of you, never reused."
+},
+{
+"key": "piercing.13",
+"page": "piercing",
+"group": "Hygiene, always first.",
+"kind": "text",
+"label": "H3: Sanitised Studio",
+"default": "Sanitised Studio"
+},
+{
+"key": "piercing.14",
+"page": "piercing",
+"group": "Hygiene, always first.",
+"kind": "text",
+"label": "P: Fully sanitised private studio and tools for ev…",
+"default": "Fully sanitised private studio and tools for every single appointment."
+},
+{
+"key": "piercing.15",
+"page": "piercing",
+"group": "Hygiene, always first.",
+"kind": "text",
+"label": "H3: Implant-Grade Jewellery",
+"default": "Implant-Grade Jewellery"
+},
+{
+"key": "piercing.16",
+"page": "piercing",
+"group": "Hygiene, always first.",
+"kind": "text",
+"label": "P: Hypoallergenic, implant-grade starter jewellery…",
+"default": "Hypoallergenic, implant-grade starter jewellery for safer, faster healing."
+},
+{
+"key": "piercing.17",
+"page": "piercing",
+"group": "Hygiene, always first.",
+"kind": "text",
+"label": "H3: Experienced Hands",
+"default": "Experienced Hands"
+},
+{
+"key": "piercing.18",
+"page": "piercing",
+"group": "Hygiene, always first.",
+"kind": "text",
+"label": "P: Precise placement and a calm, steady process fr…",
+"default": "Precise placement and a calm, steady process from consultation to aftercare advice."
+},
+{
+"key": "piercing.19",
+"page": "piercing",
+"group": "Piercing gallery",
+"kind": "text",
+"label": "SPAN: OUR WORK",
+"default": "OUR WORK"
+},
+{
+"key": "piercing.20",
+"page": "piercing",
+"group": "Piercing gallery",
+"kind": "html",
+"label": "H2: Piercing gallery",
+"default": "Piercing <span>gallery</span>"
+},
+{
+"key": "piercing.21",
+"page": "piercing",
+"group": "Piercing gallery",
+"kind": "text",
+"label": "DIV: PIERCING",
+"default": "PIERCING"
+},
+{
+"key": "piercing.22",
+"page": "piercing",
+"group": "Piercing gallery",
+"kind": "text",
+"label": "SPAN: Ear Curation",
+"default": "Ear Curation"
+},
+{
+"key": "piercing.23",
+"page": "piercing",
+"group": "Piercing gallery",
+"kind": "text",
+"label": "DIV: PIERCING",
+"default": "PIERCING"
+},
+{
+"key": "piercing.24",
+"page": "piercing",
+"group": "Piercing gallery",
+"kind": "text",
+"label": "SPAN: Helix & Tragus",
+"default": "Helix & Tragus"
+},
+{
+"key": "piercing.25",
+"page": "piercing",
+"group": "Piercing gallery",
+"kind": "text",
+"label": "DIV: PIERCING",
+"default": "PIERCING"
+},
+{
+"key": "piercing.26",
+"page": "piercing",
+"group": "Piercing gallery",
+"kind": "text",
+"label": "SPAN: Septum Piercing",
+"default": "Septum Piercing"
+},
+{
+"key": "piercing.27",
+"page": "piercing",
+"group": "Piercing gallery",
+"kind": "text",
+"label": "DIV: PIERCING",
+"default": "PIERCING"
+},
+{
+"key": "piercing.28",
+"page": "piercing",
+"group": "Piercing gallery",
+"kind": "text",
+"label": "SPAN: Nostril Piercing",
+"default": "Nostril Piercing"
+},
+{
+"key": "piercing.29",
+"page": "piercing",
+"group": "Piercing gallery",
+"kind": "text",
+"label": "DIV: PIERCING",
+"default": "PIERCING"
+},
+{
+"key": "piercing.30",
+"page": "piercing",
+"group": "Piercing gallery",
+"kind": "text",
+"label": "SPAN: Daith Piercing",
+"default": "Daith Piercing"
+},
+{
+"key": "piercing.31",
+"page": "piercing",
+"group": "Piercing gallery",
+"kind": "text",
+"label": "DIV: PIERCING",
+"default": "PIERCING"
+},
+{
+"key": "piercing.32",
+"page": "piercing",
+"group": "Piercing gallery",
+"kind": "text",
+"label": "SPAN: Body Piercing",
+"default": "Body Piercing"
+},
+{
+"key": "piercing.33",
+"page": "piercing",
+"group": "Piercing gallery",
+"kind": "text",
+"label": "A: View Full Gallery",
+"default": "View Full Gallery"
+},
+{
+"key": "piercing.34",
+"page": "piercing",
+"group": "Frequently asked questions",
+"kind": "text",
+"label": "SPAN: GOOD TO KNOW",
+"default": "GOOD TO KNOW"
+},
+{
+"key": "piercing.35",
+"page": "piercing",
+"group": "Frequently asked questions",
+"kind": "html",
+"label": "H2: Frequently asked questions",
+"default": "Frequently asked <span>questions</span>"
+},
+{
+"key": "piercing.36",
+"page": "piercing",
+"group": "Let's get it done right.",
+"kind": "text",
+"label": "SPAN: READY FOR YOUR NEXT PIERCING?",
+"default": "READY FOR YOUR NEXT PIERCING?"
+},
+{
+"key": "piercing.37",
+"page": "piercing",
+"group": "Let's get it done right.",
+"kind": "html",
+"label": "H2: Let's get it done right.",
+"default": "Let's get it <span>done right.</span>"
+},
+{
+"key": "piercing.38",
+"page": "piercing",
+"group": "Let's get it done right.",
+"kind": "text",
+"label": "A: Book Now",
+"default": "Book Now"
+},
+{
+"key": "piercing.bg1",
+"page": "piercing",
+"group": "Pierced With Purpose.",
+"kind": "bg",
+"label": "Background image: service hero bg",
+"default": "images/piercing-hero.jpeg"
+},
+{
+"key": "piercing.img2",
+"page": "piercing",
+"group": "Piercing gallery",
+"kind": "image",
+"label": "Image: Concepto Ink piercing — Ear Curation",
+"default": "images/gallery/piercing-1.jpeg"
+},
+{
+"key": "piercing.img3",
+"page": "piercing",
+"group": "Piercing gallery",
+"kind": "image",
+"label": "Image: Concepto Ink piercing — Helix & Tragus",
+"default": "images/gallery/piercing-2.jpeg"
+},
+{
+"key": "piercing.img4",
+"page": "piercing",
+"group": "Piercing gallery",
+"kind": "image",
+"label": "Image: Concepto Ink piercing — Septum Piercing",
+"default": "images/gallery/piercing-3.jpeg"
+},
+{
+"key": "piercing.img5",
+"page": "piercing",
+"group": "Piercing gallery",
+"kind": "image",
+"label": "Image: Concepto Ink piercing — Nostril Piercing",
+"default": "images/gallery/piercing-4.jpeg"
+},
+{
+"key": "piercing.img6",
+"page": "piercing",
+"group": "Piercing gallery",
+"kind": "image",
+"label": "Image: Concepto Ink piercing — Daith Piercing",
+"default": "images/gallery/piercing-5.jpeg"
+},
+{
+"key": "piercing.img7",
+"page": "piercing",
+"group": "Piercing gallery",
+"kind": "image",
+"label": "Image: Concepto Ink piercing — Body Piercing",
+"default": "images/gallery/piercing-6.jpeg"
+},
+{
+"key": "seo.piercing.title",
+"page": "piercing",
+"group": "Google / browser tab (SEO)",
+"kind": "seo",
+"label": "Page title (browser tab and Google)",
+"default": "Body Piercing Johannesburg | Prices from R250 | Concepto Ink"
+},
+{
+"key": "seo.piercing.description",
+"page": "piercing",
+"group": "Google / browser tab (SEO)",
+"kind": "seo",
+"label": "Page description (shown under the title in Google)",
+"default": "Ear, nostril, septum, lip and body piercing in Orange Grove, Johannesburg. Clear prices from R250 — book your piercing online with Concepto Ink."
+},
+{
+"key": "beauty.01",
+"page": "beauty",
+"group": "Beauty With Intention.",
+"kind": "text",
+"label": "SPAN: CONCEPTO INK BEAUTY BAR · JOHANNESBURG",
+"default": "CONCEPTO INK BEAUTY BAR · JOHANNESBURG"
+},
+{
+"key": "beauty.02",
+"page": "beauty",
+"group": "Beauty With Intention.",
+"kind": "html",
+"label": "H1: Beauty With Intention.",
+"default": "Beauty <span>With Intention.</span>"
+},
+{
+"key": "beauty.03",
+"page": "beauty",
+"group": "Beauty With Intention.",
+"kind": "text",
+"label": "P: Brows, lips and lashes in Johannesburg, enhance…",
+"default": "Brows, lips and lashes in Johannesburg, enhanced with a gentle hand and permanent make-up expertise. Tap a category below to see full pricing."
+},
+{
+"key": "beauty.04",
+"page": "beauty",
+"group": "Beauty With Intention.",
+"kind": "text",
+"label": "A: Book Now",
+"default": "Book Now"
+},
+{
+"key": "beauty.05",
+"page": "beauty",
+"group": "Beauty With Intention.",
+"kind": "text",
+"label": "A: View Gallery",
+"default": "View Gallery"
+},
+{
+"key": "beauty.06",
+"page": "beauty",
+"group": "Choose a treatment",
+"kind": "text",
+"label": "SPAN: TAP TO SEE PRICING",
+"default": "TAP TO SEE PRICING"
+},
+{
+"key": "beauty.07",
+"page": "beauty",
+"group": "Choose a treatment",
+"kind": "html",
+"label": "H2: Choose a treatment",
+"default": "Choose a <span>treatment</span>"
+},
+{
+"key": "beauty.08",
+"page": "beauty",
+"group": "Choose a treatment",
+"kind": "text",
+"label": "P: Every category opens its full price list right …",
+"default": "Every category opens its full price list right here — no scrolling required."
+},
+{
+"key": "beauty.09",
+"page": "beauty",
+"group": "Beauty, done with care.",
+"kind": "text",
+"label": "SPAN: WHY CONCEPTO INK",
+"default": "WHY CONCEPTO INK"
+},
+{
+"key": "beauty.10",
+"page": "beauty",
+"group": "Beauty, done with care.",
+"kind": "html",
+"label": "H2: Beauty, done with care.",
+"default": "Beauty, <span>done with care.</span>"
+},
+{
+"key": "beauty.11",
+"page": "beauty",
+"group": "Beauty, done with care.",
+"kind": "text",
+"label": "H3: Gentle & Precise",
+"default": "Gentle & Precise"
+},
+{
+"key": "beauty.12",
+"page": "beauty",
+"group": "Beauty, done with care.",
+"kind": "text",
+"label": "P: Every treatment is applied with a light hand an…",
+"default": "Every treatment is applied with a light hand and careful attention to your natural features."
+},
+{
+"key": "beauty.13",
+"page": "beauty",
+"group": "Beauty, done with care.",
+"kind": "text",
+"label": "H3: Hygiene First",
+"default": "Hygiene First"
+},
+{
+"key": "beauty.14",
+"page": "beauty",
+"group": "Beauty, done with care.",
+"kind": "text",
+"label": "P: Single-use tools and a fully sanitised private …",
+"default": "Single-use tools and a fully sanitised private studio for every appointment."
+},
+{
+"key": "beauty.15",
+"page": "beauty",
+"group": "Beauty, done with care.",
+"kind": "text",
+"label": "H3: Perfecting Sessions Included",
+"default": "Perfecting Sessions Included"
+},
+{
+"key": "beauty.16",
+"page": "beauty",
+"group": "Beauty, done with care.",
+"kind": "text",
+"label": "P: PMU brow and lip treatments include a follow-up…",
+"default": "PMU brow and lip treatments include a follow-up session 6–8 weeks later."
+},
+{
+"key": "beauty.17",
+"page": "beauty",
+"group": "Beauty, done with care.",
+"kind": "text",
+"label": "H3: Made For You",
+"default": "Made For You"
+},
+{
+"key": "beauty.18",
+"page": "beauty",
+"group": "Beauty, done with care.",
+"kind": "text",
+"label": "P: Every shape, tint and shade is matched to you —…",
+"default": "Every shape, tint and shade is matched to you — nothing off-the-shelf."
+},
+{
+"key": "beauty.19",
+"page": "beauty",
+"group": "Frequently asked questions",
+"kind": "text",
+"label": "SPAN: GOOD TO KNOW",
+"default": "GOOD TO KNOW"
+},
+{
+"key": "beauty.20",
+"page": "beauty",
+"group": "Frequently asked questions",
+"kind": "html",
+"label": "H2: Frequently asked questions",
+"default": "Frequently asked <span>questions</span>"
+},
+{
+"key": "beauty.21",
+"page": "beauty",
+"group": "Page Section Section Bg",
+"kind": "text",
+"label": "SPAN: READY TO GLOW?",
+"default": "READY TO GLOW?"
+},
+{
+"key": "beauty.22",
+"page": "beauty",
+"group": "Page Section Section Bg",
+"kind": "html",
+"label": "H3: Let's enhance your natural beauty.",
+"default": "Let's enhance your <em style=\"color:var(--pink-light);font-style:normal;\">natural beauty.</em>"
+},
+{
+"key": "beauty.23",
+"page": "beauty",
+"group": "Page Section Section Bg",
+"kind": "text",
+"label": "A: WhatsApp Us",
+"default": "WhatsApp Us"
+},
+{
+"key": "beauty.bg1",
+"page": "beauty",
+"group": "Beauty With Intention.",
+"kind": "bg",
+"label": "Background image: service hero bg",
+"default": "images/beauty-hero.jpeg"
+},
+{
+"key": "seo.beauty.title",
+"page": "beauty",
+"group": "Google / browser tab (SEO)",
+"kind": "seo",
+"label": "Page title (browser tab and Google)",
+"default": "Microblading & Lip Blush Johannesburg | Concepto Ink"
+},
+{
+"key": "seo.beauty.description",
+"page": "beauty",
+"group": "Google / browser tab (SEO)",
+"kind": "seo",
+"label": "Page description (shown under the title in Google)",
+"default": "Microblading, ombré powder brows, lip blush, lash lifts and tints in Orange Grove, Johannesburg. Beauty prices from R150 — book online."
+},
+{
+"key": "gallery.01",
+"page": "gallery",
+"group": "The Gallery.",
+"kind": "text",
+"label": "SPAN: OUR WORK",
+"default": "OUR WORK"
+},
+{
+"key": "gallery.02",
+"page": "gallery",
+"group": "The Gallery.",
+"kind": "html",
+"label": "H1: The Gallery.",
+"default": "The <strong>Gallery.</strong>"
+},
+{
+"key": "gallery.03",
+"page": "gallery",
+"group": "The Gallery.",
+"kind": "text",
+"label": "P: Tattoos, piercings and beauty transformations —…",
+"default": "Tattoos, piercings and beauty transformations — all in one place. Click any photo for a full-screen view."
+},
+{
+"key": "seo.gallery.title",
+"page": "gallery",
+"group": "Google / browser tab (SEO)",
+"kind": "seo",
+"label": "Page title (browser tab and Google)",
+"default": "Tattoo, Piercing & Beauty Gallery | Concepto Ink Johannesburg"
+},
+{
+"key": "seo.gallery.description",
+"page": "gallery",
+"group": "Google / browser tab (SEO)",
+"kind": "seo",
+"label": "Page description (shown under the title in Google)",
+"default": "Browse Concepto Ink's work: custom tattoos, piercings, microblading, lip blush and lashes from our private Johannesburg studio."
+},
+{
+"key": "about.01",
+"page": "about",
+"group": "ART THAT DEFINES YOU.",
+"kind": "text",
+"label": "SPAN: WHERE ART MEETS IDENTITY",
+"default": "WHERE ART MEETS IDENTITY"
+},
+{
+"key": "about.02",
+"page": "about",
+"group": "ART THAT DEFINES YOU.",
+"kind": "html",
+"label": "H1: ART THAT DEFINES YOU.",
+"default": "ART THAT <span>DEFINES YOU.</span>"
+},
+{
+"key": "about.03",
+"page": "about",
+"group": "ART THAT DEFINES YOU.",
+"kind": "text",
+"label": "P: Concepto Ink is dedicated to elevating personal…",
+"default": "Concepto Ink is dedicated to elevating personal aesthetics through precision body art and permanent cosmetic enhancements. From custom tattoo design and piercing to permanent beauty treatments like microblading and lip blush, we craft tailored looks that highlight your individuality."
+},
+{
+"key": "about.04",
+"page": "about",
+"group": "ART THAT DEFINES YOU.",
+"kind": "text",
+"label": "P: Every experience begins with a conversation. Fr…",
+"default": "Every experience begins with a conversation. From custom design to the final detail, your transformation takes place in a private Johannesburg studio where the focus stays entirely on you, your safety, and your aesthetic goals."
+},
+{
+"key": "about.05",
+"page": "about",
+"group": "ART THAT DEFINES YOU.",
+"kind": "text",
+"label": "A: Explore Tattoos",
+"default": "Explore Tattoos"
+},
+{
+"key": "about.06",
+"page": "about",
+"group": "ART THAT DEFINES YOU.",
+"kind": "text",
+"label": "A: Explore Beauty",
+"default": "Explore Beauty"
+},
+{
+"key": "about.07",
+"page": "about",
+"group": "ART THAT DEFINES YOU.",
+"kind": "text",
+"label": "P: Pieces Created",
+"default": "Pieces Created"
+},
+{
+"key": "about.08",
+"page": "about",
+"group": "ART THAT DEFINES YOU.",
+"kind": "text",
+"label": "P: Studio Disciplines",
+"default": "Studio Disciplines"
+},
+{
+"key": "about.09",
+"page": "about",
+"group": "ART THAT DEFINES YOU.",
+"kind": "text",
+"label": "P: Private Studio",
+"default": "Private Studio"
+},
+{
+"key": "about.img1",
+"page": "about",
+"group": "ART THAT DEFINES YOU.",
+"kind": "image",
+"label": "Image: Concepto Ink studio",
+"default": "images/about.jpeg"
+},
+{
+"key": "seo.about.title",
+"page": "about",
+"group": "Google / browser tab (SEO)",
+"kind": "seo",
+"label": "Page title (browser tab and Google)",
+"default": "About Concepto Ink | Tattoo & Beauty Studio Johannesburg"
+},
+{
+"key": "seo.about.description",
+"page": "about",
+"group": "Google / browser tab (SEO)",
+"kind": "seo",
+"label": "Page description (shown under the title in Google)",
+"default": "Concepto Ink is a private Johannesburg studio for custom tattoos, piercings and permanent beauty — built around you, your safety and your goals."
+},
+{
+"key": "contact.01",
+"page": "contact",
+"group": "LET'S CREATE SOMETHING BOLD.",
+"kind": "text",
+"label": "SPAN: GET IN TOUCH",
+"default": "GET IN TOUCH"
+},
+{
+"key": "contact.02",
+"page": "contact",
+"group": "LET'S CREATE SOMETHING BOLD.",
+"kind": "html",
+"label": "H1: LET'S CREATE SOMETHING BOLD.",
+"default": "LET'S CREATE<br><span>SOMETHING BOLD.</span>"
+},
+{
+"key": "contact.03",
+"page": "contact",
+"group": "LET'S CREATE SOMETHING BOLD.",
+"kind": "text",
+"label": "P: Ready to bring your idea to life? Visit Concept…",
+"default": "Ready to bring your idea to life? Visit Concepto Ink or get in touch with us to discuss your next tattoo, piercing or beauty experience."
+},
+{
+"key": "contact.04",
+"page": "contact",
+"group": "LET'S CREATE SOMETHING BOLD.",
+"kind": "text",
+"label": "SPAN: ADDRESS",
+"default": "ADDRESS"
+},
+{
+"key": "contact.05",
+"page": "contact",
+"group": "LET'S CREATE SOMETHING BOLD.",
+"kind": "text",
+"label": "SPAN: PHONE",
+"default": "PHONE"
+},
+{
+"key": "contact.06",
+"page": "contact",
+"group": "LET'S CREATE SOMETHING BOLD.",
+"kind": "text",
+"label": "SPAN: OPENING HOURS",
+"default": "OPENING HOURS"
+},
+{
+"key": "contact.07",
+"page": "contact",
+"group": "LET'S CREATE SOMETHING BOLD.",
+"kind": "text",
+"label": "SPAN: CONCEPTO INK",
+"default": "CONCEPTO INK"
+},
+{
+"key": "contact.08",
+"page": "contact",
+"group": "LET'S CREATE SOMETHING BOLD.",
+"kind": "html",
+"label": "H3: BOOK YOUR EXPERIENCE.",
+"default": "BOOK YOUR<br><span>EXPERIENCE.</span>"
+},
+{
+"key": "contact.09",
+"page": "contact",
+"group": "LET'S CREATE SOMETHING BOLD.",
+"kind": "text",
+"label": "P: Have a tattoo idea, piercing enquiry or beauty …",
+"default": "Have a tattoo idea, piercing enquiry or beauty request? Reach out directly and let's talk."
+},
+{
+"key": "contact.10",
+"page": "contact",
+"group": "LET'S CREATE SOMETHING BOLD.",
+"kind": "text",
+"label": "SPAN: WhatsApp Us",
+"default": "WhatsApp Us"
+},
+{
+"key": "contact.11",
+"page": "contact",
+"group": "LET'S CREATE SOMETHING BOLD.",
+"kind": "text",
+"label": "SPAN: Call Us",
+"default": "Call Us"
+},
+{
+"key": "seo.contact.title",
+"page": "contact",
+"group": "Google / browser tab (SEO)",
+"kind": "seo",
+"label": "Page title (browser tab and Google)",
+"default": "Contact & Directions | Concepto Ink, Orange Grove Johannesburg"
+},
+{
+"key": "seo.contact.description",
+"page": "contact",
+"group": "Google / browser tab (SEO)",
+"kind": "seo",
+"label": "Page description (shown under the title in Google)",
+"default": "Visit Concepto Ink at 48 1st Street, Orange Grove, Johannesburg. Call 083 531 9734, WhatsApp us or get directions. Open 7 days a week."
+},
+{
+"key": "booking.01",
+"page": "booking",
+"group": "Book Your Experience",
+"kind": "text",
+"label": "SPAN: SECURE YOUR SLOT",
+"default": "SECURE YOUR SLOT"
+},
+{
+"key": "booking.02",
+"page": "booking",
+"group": "Book Your Experience",
+"kind": "html",
+"label": "H1: Book Your Experience",
+"default": "Book Your <span>Experience</span>"
+},
+{
+"key": "booking.03",
+"page": "booking",
+"group": "Book Your Experience",
+"kind": "text",
+"label": "P: A R200 booking fee confirms your appointment an…",
+"default": "A R200 booking fee confirms your appointment and is deducted from your final price. Paid securely via PayFast."
+},
+{
+"key": "booking.04",
+"page": "booking",
+"group": "Book Your Experience",
+"kind": "text",
+"label": "SPAN: YOU'RE BOOKING",
+"default": "YOU'RE BOOKING"
+},
+{
+"key": "booking.05",
+"page": "booking",
+"group": "Book Your Experience",
+"kind": "text",
+"label": "H3: General enquiry",
+"default": "General enquiry"
+},
+{
+"key": "booking.06",
+"page": "booking",
+"group": "Book Your Experience",
+"kind": "text",
+"label": "SPAN: Booking Fee",
+"default": "Booking Fee"
+},
+{
+"key": "booking.07",
+"page": "booking",
+"group": "Book Your Experience",
+"kind": "text",
+"label": "STRONG: R200",
+"default": "R200"
+},
+{
+"key": "booking.08",
+"page": "booking",
+"group": "Book Your Experience",
+"kind": "text",
+"label": "LI: Deducted from your final treatment price",
+"default": "Deducted from your final treatment price"
+},
+{
+"key": "booking.09",
+"page": "booking",
+"group": "Book Your Experience",
+"kind": "text",
+"label": "LI: Confirms your date & time slot",
+"default": "Confirms your date & time slot"
+},
+{
+"key": "booking.10",
+"page": "booking",
+"group": "Book Your Experience",
+"kind": "text",
+"label": "LI: Paid securely through PayFast",
+"default": "Paid securely through PayFast"
+},
+{
+"key": "booking.11",
+"page": "booking",
+"group": "Book Your Experience",
+"kind": "text",
+"label": "LI: Non-refundable on late cancellation (within 48 …",
+"default": "Non-refundable on late cancellation (within 48 hours)"
+},
+{
+"key": "booking.12",
+"page": "booking",
+"group": "Book Your Experience",
+"kind": "text",
+"label": "SPAN: Secured by PayFast — South Africa's trusted pay…",
+"default": "Secured by PayFast — South Africa's trusted payment gateway"
+},
+{
+"key": "seo.booking.title",
+"page": "booking",
+"group": "Google / browser tab (SEO)",
+"kind": "seo",
+"label": "Page title (browser tab and Google)",
+"default": "Book an Appointment | R200 Booking Fee | Concepto Ink"
+},
+{
+"key": "seo.booking.description",
+"page": "booking",
+"group": "Google / browser tab (SEO)",
+"kind": "seo",
+"label": "Page description (shown under the title in Google)",
+"default": "Book your tattoo, piercing or beauty appointment at Concepto Ink, Johannesburg. A R200 booking fee, deducted from your final price, is paid via PayFast."
+},
+{
+"key": "success.01",
+"page": "success",
+"group": "You're Booked In.",
+"kind": "text",
+"label": "SPAN: BOOKING FEE RECEIVED",
+"default": "BOOKING FEE RECEIVED"
+},
+{
+"key": "success.02",
+"page": "success",
+"group": "You're Booked In.",
+"kind": "html",
+"label": "H1: You're Booked In.",
+"default": "You're <span>Booked In.</span>"
+},
+{
+"key": "success.03",
+"page": "success",
+"group": "You're Booked In.",
+"kind": "text",
+"label": "P: Thank you — your R200 booking fee has been rece…",
+"default": "Thank you — your R200 booking fee has been received via PayFast. Concepto Ink will be in touch on WhatsApp to confirm your date and time."
+},
+{
+"key": "success.04",
+"page": "success",
+"group": "You're Booked In.",
+"kind": "text",
+"label": "SPAN: WHAT HAPPENS NEXT",
+"default": "WHAT HAPPENS NEXT"
+},
+{
+"key": "success.05",
+"page": "success",
+"group": "You're Booked In.",
+"kind": "text",
+"label": "LI: We'll confirm your appointment slot within 24 h…",
+"default": "We'll confirm your appointment slot within 24 hours"
+},
+{
+"key": "success.06",
+"page": "success",
+"group": "You're Booked In.",
+"kind": "text",
+"label": "LI: Your R200 fee is deducted from the final price …",
+"default": "Your R200 fee is deducted from the final price on the day"
+},
+{
+"key": "success.07",
+"page": "success",
+"group": "You're Booked In.",
+"kind": "text",
+"label": "LI: Keep an eye on WhatsApp for confirmation and an…",
+"default": "Keep an eye on WhatsApp for confirmation and any prep notes"
+},
+{
+"key": "success.08",
+"page": "success",
+"group": "You're Booked In.",
+"kind": "text",
+"label": "A: Message Us",
+"default": "Message Us"
+},
+{
+"key": "success.09",
+"page": "success",
+"group": "You're Booked In.",
+"kind": "text",
+"label": "A: Back to Home",
+"default": "Back to Home"
+},
+{
+"key": "seo.success.title",
+"page": "success",
+"group": "Google / browser tab (SEO)",
+"kind": "seo",
+"label": "Page title (browser tab and Google)",
+"default": "Booking Confirmed | Concepto Ink"
+},
+{
+"key": "seo.success.description",
+"page": "success",
+"group": "Google / browser tab (SEO)",
+"kind": "seo",
+"label": "Page description (shown under the title in Google)",
+"default": "Your R200 booking fee was received — Concepto Ink will confirm your appointment shortly."
+},
+{
+"key": "block.policies",
+"page": "policies",
+"group": "Page body",
+"kind": "block",
+"label": "Whole page body (headings, paragraphs, lists)",
+"default": "<div class=\"policy-intro\">\n<span class=\"policy-label\">TRANSPARENCY &amp; TRUST</span>\n<h2>Everything you should know <strong>before you book.</strong></h2>\n<p>We want every client to feel confident and looked after. Our policies explain how bookings, the R200 booking fee, cancellations, refunds, aftercare and your personal information are handled at our Johannesburg studio.</p>\n</div>\n<div class=\"policy-cards\">\n<a class=\"policy-card\" href=\"refund-policy.html\">\n<span class=\"policy-card-num\">01</span>\n<h2>Refund &amp; Exchange Policy</h2>\n<p>Returns, refunds, tattoo deposits, cancellations, beauty services, aftercare and your rights under South African consumer law.</p>\n<span class=\"policy-card-more\">Read policy →</span>\n</a>\n<a class=\"policy-card\" href=\"terms-and-conditions.html\">\n<span class=\"policy-card-num\">02</span>\n<h2>Terms &amp; Conditions</h2>\n<p>How bookings, pricing, the R200 booking fee, payments, your responsibilities and website use work.</p>\n<span class=\"policy-card-more\">Read terms →</span>\n</a>\n<a class=\"policy-card\" href=\"privacy-policy.html\">\n<span class=\"policy-card-num\">03</span>\n<h2>Privacy Policy</h2>\n<p>What personal information we collect, how it is used and protected, and your rights under POPIA.</p>\n<span class=\"policy-card-more\">Read privacy policy →</span>\n</a>\n</div>\n<div class=\"policy-contact\">\n<div class=\"policy-contact-content\">\n<span>NEED HELP?</span>\n<h2>Questions about <strong>our policies?</strong></h2>\n<p>Message or call us and we will gladly explain anything before you book.</p>\n</div>\n<div class=\"policy-contact-actions\">\n<a href=\"https://wa.me/27835319734\" rel=\"noopener noreferrer\" target=\"_blank\"><i class=\"fa-brands fa-whatsapp\"></i> WhatsApp Us</a>\n<a href=\"tel:+27835319734\"><i class=\"fa-solid fa-phone\"></i> Call Us</a>\n</div>\n</div>\n<div class=\"policy-updated\"><span>LAST UPDATED</span><strong>OCTOBER 2026</strong></div>"
+},
+{
+"key": "policies.01",
+"page": "policies",
+"group": "Our Policies",
+"kind": "text",
+"label": "SPAN: CONCEPTO INK",
+"default": "CONCEPTO INK"
+},
+{
+"key": "policies.02",
+"page": "policies",
+"group": "Our Policies",
+"kind": "html",
+"label": "H1: Our Policies",
+"default": "Our <strong>Policies</strong>"
+},
+{
+"key": "policies.03",
+"page": "policies",
+"group": "Our Policies",
+"kind": "text",
+"label": "P: Clear terms for tattoos • piercings • beauty",
+"default": "Clear terms for tattoos • piercings • beauty"
+},
+{
+"key": "seo.policies.title",
+"page": "policies",
+"group": "Google / browser tab (SEO)",
+"kind": "seo",
+"label": "Page title (browser tab and Google)",
+"default": "Policies & Legal | Concepto Ink Johannesburg"
+},
+{
+"key": "seo.policies.description",
+"page": "policies",
+"group": "Google / browser tab (SEO)",
+"kind": "seo",
+"label": "Page description (shown under the title in Google)",
+"default": "Concepto Ink policies: refund & exchange, terms and conditions and privacy policy for our Johannesburg tattoo, piercing and beauty studio."
+},
+{
+"key": "block.refund",
+"page": "refund",
+"group": "Page body",
+"kind": "block",
+"label": "Whole page body (headings, paragraphs, lists)",
+"default": "<div class=\"policy-intro\">\n<span class=\"policy-label\">HOW WE LOOK AFTER YOU</span>\n<h2>Fair, clear <strong>and simple.</strong></h2>\n<p>At Concepto Ink, we take pride in providing quality products and professional services. We want every client to have a positive experience, and this Refund &amp; Exchange Policy explains how refunds, exchanges, cancellations and returns are handled.</p>\n</div>\n<div class=\"policy-sections\">\n<section class=\"policy-section\">\n<div class=\"policy-number\">01</div>\n<div class=\"policy-body\">\n<span>ONLINE ORDERS</span>\n<h3>Products Purchased Online</h3>\n<h4>Returns &amp; Exchanges</h4><p>We accept returns or exchanges where:</p><ul><li>The incorrect product was sent.</li><li>The product arrived damaged or defective.</li><li>The product does not reasonably correspond with its description on our website.</li><li>The product is otherwise eligible for return under applicable South African consumer law.</li></ul><p>For change-of-mind returns, products must generally be unused, undamaged and in their original packaging, where applicable.</p><p>Products that have been opened, used, personalised or altered may not be eligible for a change-of-mind exchange or refund, subject to your rights under applicable law.</p><h4>Damaged or Incorrect Orders</h4><p>If your order arrives damaged or you receive the wrong item, please contact us within 48 hours of delivery and provide your order number, a description of the problem, and clear photographs of the product and packaging. We will assess the issue and, where appropriate, arrange a replacement, exchange or refund.</p>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">02</div>\n<div class=\"policy-body\">\n<span>REFUNDS</span>\n<h3>Refunds</h3>\n<p>Where a refund is approved, the refund will normally be made using the same payment method used for the original purchase, where reasonably possible. Refund processing times may depend on the payment provider or bank and may take several business days to reflect in your account.</p><p>Shipping or delivery fees may be treated separately depending on the reason for the return and applicable consumer law.</p><p>Nothing in this policy limits any consumer rights that cannot legally be excluded under South African law.</p>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">03</div>\n<div class=\"policy-body\">\n<span>DEPOSITS</span>\n<h3>Tattoo Bookings &amp; Deposits</h3>\n<p>Tattoo appointments require a booking deposit where specified at the time of booking. Because tattoo appointments involve reserving the artist's time and preparing for a specific appointment, deposits are generally non-refundable when a client cancels, fails to attend, or repeatedly reschedules, except where a refund is required by law or otherwise agreed by Concepto Ink.</p><p>Deposits may be transferred to another appointment where the client provides sufficient notice and the rescheduling conditions communicated at the time of booking are followed. A deposit is not transferable to another person unless Concepto Ink agrees to the transfer in writing.</p>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">04</div>\n<div class=\"policy-body\">\n<span>NOTICE</span>\n<h3>Cancellations &amp; Rescheduling</h3>\n<p>Please provide at least 48 hours' notice if you need to cancel or reschedule a tattoo or beauty appointment.</p><p>Late cancellations, repeated rescheduling and no-shows may result in the loss of the booking deposit and/or require a new deposit before another appointment can be booked.</p><p>If Concepto Ink needs to cancel or reschedule your appointment, we will contact you as soon as reasonably possible and provide an alternative appointment or refund the applicable deposit where appropriate.</p>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">05</div>\n<div class=\"policy-body\">\n<span>BEAUTY</span>\n<h3>Beauty Services</h3>\n<p>Beauty services such as brows, lip treatments, lashes and other treatments are personalised services and therefore cannot simply be \"exchanged\" after the treatment has been performed.</p><p>If you believe that a beauty service was not performed according to the agreed service or that there is a service-related issue, please contact us as soon as possible so that we can assess the matter and determine an appropriate remedy.</p><p>Where appropriate, Concepto Ink may offer a correction or touch-up in accordance with the specific treatment's terms. Any correction or touch-up is subject to the treatment type, healing process and professional assessment.</p>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">06</div>\n<div class=\"policy-body\">\n<span>TATTOOS</span>\n<h3>Tattoo Services</h3>\n<p>Tattoo work is custom artwork created specifically for the individual client. Once a tattoo has been completed, refunds are generally not available simply because the client later changes their mind about the design, placement, size or appearance.</p><p>Where a concern relates to the quality or execution of the service, please contact Concepto Ink so that the matter can be assessed. Tattoo healing varies from person to person, and healing-related changes do not automatically constitute a defect in the service.</p>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">07</div>\n<div class=\"policy-body\">\n<span>AFTERCARE</span>\n<h3>Aftercare</h3>\n<p>Clients are responsible for following the aftercare instructions provided by Concepto Ink. Issues resulting from failure to follow aftercare instructions, picking or scratching the tattoo, exposure to contamination, excessive sun exposure, swimming during the recommended healing period, or other improper aftercare may affect eligibility for a complimentary correction or touch-up.</p>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">08</div>\n<div class=\"policy-body\">\n<span>REQUESTS</span>\n<h3>How to Request a Refund or Exchange</h3>\n<p>Please contact us through the contact details provided on our website and include:</p><ul><li>Full name</li><li>Order number or booking reference</li><li>Date of purchase/appointment</li><li>Reason for the request</li><li>Photographs or other supporting information, where applicable</li></ul><p>Please do not send products back without first contacting us and receiving return instructions.</p>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">09</div>\n<div class=\"policy-body\">\n<span>YOUR RIGHTS</span>\n<h3>Legal Rights</h3>\n<p>This policy is intended to operate alongside, and not replace, your rights under the Consumer Protection Act 68 of 2008 and other applicable South African law. Where applicable law provides a consumer with a right to return goods, obtain a repair, replacement or refund, those rights will apply.</p><p>For defective goods, the Consumer Protection Act provides an implied warranty of quality and, subject to the Act's requirements, allows qualifying goods to be returned within six months of delivery.</p><p>Concepto Ink reserves the right to assess each refund, return, exchange or service complaint on its individual circumstances, subject always to applicable South African law.</p>\n</div>\n</section>\n</div>\n<div class=\"policy-contact\">\n<div class=\"policy-contact-content\">\n<span>NEED HELP?</span>\n<h2>Questions about <strong>our policies?</strong></h2>\n<p>Message or call us and we will gladly explain anything before you book.</p>\n</div>\n<div class=\"policy-contact-actions\">\n<a href=\"https://wa.me/27835319734\" rel=\"noopener noreferrer\" target=\"_blank\"><i class=\"fa-brands fa-whatsapp\"></i> WhatsApp Us</a>\n<a href=\"tel:+27835319734\"><i class=\"fa-solid fa-phone\"></i> Call Us</a>\n</div>\n</div>\n<div class=\"policy-updated\"><span>LAST UPDATED</span><strong>SEPTEMBER 2026</strong></div>\n<div class=\"policy-back-wrap\">\n<a class=\"policy-back\" href=\"policies.html\">← All policies</a>\n<p class=\"policy-related\">Also read: <a href=\"terms-and-conditions.html\">Terms &amp; Conditions</a> · <a href=\"privacy-policy.html\">Privacy Policy</a> · <a href=\"policies.html\">All policies</a></p>\n</div>"
+},
+{
+"key": "refund.01",
+"page": "refund",
+"group": "Refund & Exchange Policy",
+"kind": "text",
+"label": "SPAN: CONCEPTO INK",
+"default": "CONCEPTO INK"
+},
+{
+"key": "refund.02",
+"page": "refund",
+"group": "Refund & Exchange Policy",
+"kind": "html",
+"label": "H1: Refund & Exchange Policy",
+"default": "Refund & <strong>Exchange</strong> Policy"
+},
+{
+"key": "refund.03",
+"page": "refund",
+"group": "Refund & Exchange Policy",
+"kind": "text",
+"label": "P: Tattoos • Beauty • Art",
+"default": "Tattoos • Beauty • Art"
+},
+{
+"key": "seo.refund.title",
+"page": "refund",
+"group": "Google / browser tab (SEO)",
+"kind": "seo",
+"label": "Page title (browser tab and Google)",
+"default": "Refund & Exchange Policy | Concepto Ink Johannesburg"
+},
+{
+"key": "seo.refund.description",
+"page": "refund",
+"group": "Google / browser tab (SEO)",
+"kind": "seo",
+"label": "Page description (shown under the title in Google)",
+"default": "Concepto Ink refund & exchange policy: online products, tattoo and beauty bookings, deposits, cancellations, aftercare and your rights under South African law."
+},
+{
+"key": "block.terms",
+"page": "terms",
+"group": "Page body",
+"kind": "block",
+"label": "Whole page body (headings, paragraphs, lists)",
+"default": "<div class=\"policy-intro\">\n<span class=\"policy-label\">BEFORE YOU BOOK</span>\n<h2>The agreement between <strong>you and us.</strong></h2>\n<p>These Terms &amp; Conditions apply to everything you do with Concepto Ink: visiting this website, booking an appointment, paying the booking fee and receiving a service at our studio. By booking or paying, you confirm that you have read and accepted them.</p>\n</div>\n<div class=\"policy-sections\">\n<section class=\"policy-section\">\n<div class=\"policy-number\">01</div>\n<div class=\"policy-body\">\n<span>WHO WE ARE</span>\n<h3>About Concepto Ink</h3>\n<p>Concepto Ink is a private tattoo, piercing and beauty studio at 48 1st Street, Orange Grove (Fairwood), Johannesburg, 2192. You can call or WhatsApp us on 083 531 9734.</p><p>Studio hours: Monday to Saturday 9:00 AM – 7:00 PM and Sunday 10:00 AM – 5:30 PM.</p>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">02</div>\n<div class=\"policy-body\">\n<span>SERVICES</span>\n<h3>Services &amp; Pricing</h3>\n<p>We offer custom tattoos, ear, face and body piercing, and permanent beauty treatments such as microblading, ombré powder brows, lip blush, brow lamination and lash services.</p><p>Prices on this website are our current listed prices. Tattoos are quoted by size, detail and placement, and the final price is confirmed at consultation. Prices may change from time to time, and we will confirm the price of your service before work begins.</p>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">03</div>\n<div class=\"policy-body\">\n<span>BOOKING FEE</span>\n<h3>Bookings &amp; the R200 Booking Fee</h3>\n<ul><li>Bookings made through this website require a R200 booking fee, paid online through PayFast.</li><li>The booking fee secures your appointment and is deducted from the final price of your service.</li><li>The fee is for the booking only — it does not cover the full cost of your service. The balance is payable at the studio on the day.</li><li>We aim to confirm your date and time with you on WhatsApp within 24 hours of receiving your booking fee.</li></ul><p>How deposits are treated if you cancel, do not attend or reschedule is set out in our <a href=\"refund-policy.html\">Refund &amp; Exchange Policy</a>.</p>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">04</div>\n<div class=\"policy-body\">\n<span>NOTICE</span>\n<h3>Cancellations &amp; Rescheduling</h3>\n<p>Please provide at least 48 hours' notice if you need to cancel or reschedule a tattoo or beauty appointment. Late cancellations, repeated rescheduling and no-shows may result in the loss of the booking deposit and/or require a new deposit before another appointment can be booked.</p><p>If we need to cancel or reschedule your appointment, we will contact you as soon as reasonably possible and offer an alternative appointment or refund the applicable deposit where appropriate.</p>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">05</div>\n<div class=\"policy-body\">\n<span>YOU</span>\n<h3>Your Responsibilities</h3>\n<ul><li>Give us accurate contact details and booking information.</li><li>Tell us before your appointment about anything that may affect your service, such as allergies, medical conditions or medication.</li><li>Follow the aftercare instructions we give you.</li></ul>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">06</div>\n<div class=\"policy-body\">\n<span>RESULTS</span>\n<h3>Tattoo, Piercing &amp; Beauty Services</h3>\n<p>Tattoos and permanent beauty treatments are personalised services. Healing and results vary from person to person, and healing-related changes do not automatically constitute a defect in the service.</p><p>Beauty treatments cannot be exchanged once they have been performed. Where a concern is raised, we will assess it and, where appropriate, may offer a correction or touch-up, subject to the treatment type, the healing process and professional assessment. Where a follow-up or perfecting session is listed with a service, it is included as described.</p>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">07</div>\n<div class=\"policy-body\">\n<span>AFTERCARE</span>\n<h3>Aftercare</h3>\n<p>You are responsible for following the aftercare instructions provided by Concepto Ink. Problems resulting from improper aftercare — such as picking or scratching, contamination, excessive sun exposure or swimming during the healing period — may affect eligibility for a complimentary correction or touch-up.</p>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">08</div>\n<div class=\"policy-body\">\n<span>PAYMENTS</span>\n<h3>Payments</h3>\n<p>Online booking fees are processed securely by PayFast. We do not see or store your card details. The balance of your service is payable at the studio on the day of your appointment.</p>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">09</div>\n<div class=\"policy-body\">\n<span>REFUNDS</span>\n<h3>Refunds &amp; Exchanges</h3>\n<p>Refunds, exchanges and returns are governed by our <a href=\"refund-policy.html\">Refund &amp; Exchange Policy</a>, which forms part of these Terms &amp; Conditions.</p>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">10</div>\n<div class=\"policy-body\">\n<span>WEBSITE</span>\n<h3>Website Use &amp; Intellectual Property</h3>\n<p>The content of this website — including text, designs, logos, photographs and artwork — belongs to Concepto Ink or is used with permission. You may not copy, reproduce or use it commercially without our written permission.</p><p>We work to keep the information on this website accurate, but prices, availability and other details may change without notice.</p>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">11</div>\n<div class=\"policy-body\">\n<span>LIABILITY</span>\n<h3>Limitation of Liability</h3>\n<p>To the extent permitted by law, Concepto Ink is not liable for indirect or consequential loss, or for problems arising from inaccurate information supplied by you or from a failure to follow aftercare instructions.</p><p>Nothing in these terms limits any right you have under the Consumer Protection Act 68 of 2008 or other South African law that cannot legally be excluded.</p>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">12</div>\n<div class=\"policy-body\">\n<span>GENERAL</span>\n<h3>Governing Law &amp; Changes</h3>\n<p>These Terms &amp; Conditions are governed by the laws of the Republic of South Africa. We may update them from time to time; the version published on this page is the one that applies. If you have questions, call or WhatsApp us on 083 531 9734.</p>\n</div>\n</section>\n</div>\n<div class=\"policy-contact\">\n<div class=\"policy-contact-content\">\n<span>NEED HELP?</span>\n<h2>Questions about <strong>our policies?</strong></h2>\n<p>Message or call us and we will gladly explain anything before you book.</p>\n</div>\n<div class=\"policy-contact-actions\">\n<a href=\"https://wa.me/27835319734\" rel=\"noopener noreferrer\" target=\"_blank\"><i class=\"fa-brands fa-whatsapp\"></i> WhatsApp Us</a>\n<a href=\"tel:+27835319734\"><i class=\"fa-solid fa-phone\"></i> Call Us</a>\n</div>\n</div>\n<div class=\"policy-updated\"><span>LAST UPDATED</span><strong>OCTOBER 2026</strong></div>\n<div class=\"policy-back-wrap\">\n<a class=\"policy-back\" href=\"policies.html\">← All policies</a>\n<p class=\"policy-related\">Also read: <a href=\"refund-policy.html\">Refund &amp; Exchange Policy</a> · <a href=\"privacy-policy.html\">Privacy Policy</a> · <a href=\"policies.html\">All policies</a></p>\n</div>"
+},
+{
+"key": "terms.01",
+"page": "terms",
+"group": "Terms & Conditions",
+"kind": "text",
+"label": "SPAN: CONCEPTO INK",
+"default": "CONCEPTO INK"
+},
+{
+"key": "terms.02",
+"page": "terms",
+"group": "Terms & Conditions",
+"kind": "html",
+"label": "H1: Terms & Conditions",
+"default": "Terms & <strong>Conditions</strong>"
+},
+{
+"key": "terms.03",
+"page": "terms",
+"group": "Terms & Conditions",
+"kind": "text",
+"label": "P: Concepto Ink • Johannesburg",
+"default": "Concepto Ink • Johannesburg"
+},
+{
+"key": "seo.terms.title",
+"page": "terms",
+"group": "Google / browser tab (SEO)",
+"kind": "seo",
+"label": "Page title (browser tab and Google)",
+"default": "Terms & Conditions | Concepto Ink Johannesburg"
+},
+{
+"key": "seo.terms.description",
+"page": "terms",
+"group": "Google / browser tab (SEO)",
+"kind": "seo",
+"label": "Page description (shown under the title in Google)",
+"default": "Terms & Conditions for Concepto Ink, Johannesburg: bookings, the R200 booking fee, cancellations, pricing, aftercare, payments and website use."
+},
+{
+"key": "block.privacy",
+"page": "privacy",
+"group": "Page body",
+"kind": "block",
+"label": "Whole page body (headings, paragraphs, lists)",
+"default": "<div class=\"policy-intro\">\n<span class=\"policy-label\">YOUR PRIVACY</span>\n<h2>Your information, <strong>handled with care.</strong></h2>\n<p>Concepto Ink respects your privacy. This policy explains what personal information we collect, why we collect it, who we share it with and your rights under the Protection of Personal Information Act 4 of 2013 (POPIA).</p>\n</div>\n<div class=\"policy-sections\">\n<section class=\"policy-section\">\n<div class=\"policy-number\">01</div>\n<div class=\"policy-body\">\n<span>WHO WE ARE</span>\n<h3>Who We Are</h3>\n<p>Concepto Ink, 48 1st Street, Orange Grove (Fairwood), Johannesburg, 2192, is the responsible party for the personal information described in this policy. You can reach us on 083 531 9734 (call or WhatsApp).</p>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">02</div>\n<div class=\"policy-body\">\n<span>WHAT WE COLLECT</span>\n<h3>Information We Collect</h3>\n<ul><li>Your name and surname, email address and phone/WhatsApp number.</li><li>The service you want to book and any notes you give us, such as preferred dates, placement or reference ideas.</li><li>A payment reference when you pay the R200 booking fee. PayFast processes the payment; we do not receive or store your card details.</li><li>Messages you send us by WhatsApp, phone or social media.</li><li>Basic technical information (such as IP address and browser type) that is processed by our website host and by third-party services used on the site.</li></ul>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">03</div>\n<div class=\"policy-body\">\n<span>WHY</span>\n<h3>How We Use Your Information</h3>\n<ul><li>To arrange, confirm and manage your appointment.</li><li>To process your R200 booking fee.</li><li>To contact you about your booking, rescheduling and aftercare.</li><li>To answer your enquiries.</li><li>To meet legal and record-keeping obligations and to keep this website working properly.</li></ul>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">04</div>\n<div class=\"policy-body\">\n<span>PAYMENTS</span>\n<h3>Payments</h3>\n<p>Booking fees are paid through PayFast's secure checkout. Your card or bank details are entered on PayFast and are handled under PayFast's own privacy and security practices.</p>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">05</div>\n<div class=\"policy-body\">\n<span>SHARING</span>\n<h3>Who We Share It With</h3>\n<p>We only share personal information with the service providers we need to run the website and the business: PayFast (payments), Vercel (website hosting), Google (fonts and the embedded map) and Cloudflare (icon files), and Meta's WhatsApp when you message us. We do not sell your personal information.</p>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">06</div>\n<div class=\"policy-body\">\n<span>COOKIES</span>\n<h3>Cookies &amp; Third-Party Content</h3>\n<p>We do not use advertising cookies, and this website does not currently run analytics tools. Embedded third-party content, such as the Google Map on our contact page, may set its own cookies under that provider's policies. If we add analytics or advertising in future, we will update this policy.</p>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">07</div>\n<div class=\"policy-body\">\n<span>RETENTION</span>\n<h3>How Long We Keep It</h3>\n<p>We keep personal information only for as long as it is needed for the purposes above, including any legal, tax or record-keeping requirements.</p>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">08</div>\n<div class=\"policy-body\">\n<span>SECURITY</span>\n<h3>Keeping It Safe</h3>\n<p>We take reasonable technical and organisational steps to protect your personal information. No method of sending information over the internet is completely secure, so we cannot guarantee absolute security.</p>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">09</div>\n<div class=\"policy-body\">\n<span>YOUR RIGHTS</span>\n<h3>Your Rights Under POPIA</h3>\n<p>Under the Protection of Personal Information Act 4 of 2013 (POPIA) you may ask us to confirm what personal information we hold about you, to correct or delete it, and you may object to its processing or withdraw your consent where it applies. Contact us on 083 531 9734 and we will respond as soon as reasonably possible.</p><p>If you are unhappy with how your information is handled, you have the right to complain to the Information Regulator (South Africa).</p>\n</div>\n</section>\n<section class=\"policy-section\">\n<div class=\"policy-number\">10</div>\n<div class=\"policy-body\">\n<span>CHANGES</span>\n<h3>Changes to This Policy</h3>\n<p>We may update this policy from time to time. The version on this page, with the date shown below, is the one that applies.</p>\n</div>\n</section>\n</div>\n<div class=\"policy-contact\">\n<div class=\"policy-contact-content\">\n<span>NEED HELP?</span>\n<h2>Questions about <strong>our policies?</strong></h2>\n<p>Message or call us and we will gladly explain anything before you book.</p>\n</div>\n<div class=\"policy-contact-actions\">\n<a href=\"https://wa.me/27835319734\" rel=\"noopener noreferrer\" target=\"_blank\"><i class=\"fa-brands fa-whatsapp\"></i> WhatsApp Us</a>\n<a href=\"tel:+27835319734\"><i class=\"fa-solid fa-phone\"></i> Call Us</a>\n</div>\n</div>\n<div class=\"policy-updated\"><span>LAST UPDATED</span><strong>OCTOBER 2026</strong></div>\n<div class=\"policy-back-wrap\">\n<a class=\"policy-back\" href=\"policies.html\">← All policies</a>\n<p class=\"policy-related\">Also read: <a href=\"refund-policy.html\">Refund &amp; Exchange Policy</a> · <a href=\"terms-and-conditions.html\">Terms &amp; Conditions</a> · <a href=\"policies.html\">All policies</a></p>\n</div>"
+},
+{
+"key": "privacy.01",
+"page": "privacy",
+"group": "Privacy Policy",
+"kind": "text",
+"label": "SPAN: CONCEPTO INK",
+"default": "CONCEPTO INK"
+},
+{
+"key": "privacy.02",
+"page": "privacy",
+"group": "Privacy Policy",
+"kind": "html",
+"label": "H1: Privacy Policy",
+"default": "Privacy <strong>Policy</strong>"
+},
+{
+"key": "privacy.03",
+"page": "privacy",
+"group": "Privacy Policy",
+"kind": "text",
+"label": "P: Your information • Protected under POPIA",
+"default": "Your information • Protected under POPIA"
+},
+{
+"key": "seo.privacy.title",
+"page": "privacy",
+"group": "Google / browser tab (SEO)",
+"kind": "seo",
+"label": "Page title (browser tab and Google)",
+"default": "Privacy Policy (POPIA) | Concepto Ink Johannesburg"
+},
+{
+"key": "seo.privacy.description",
+"page": "privacy",
+"group": "Google / browser tab (SEO)",
+"kind": "seo",
+"label": "Page description (shown under the title in Google)",
+"default": "How Concepto Ink collects, uses and protects your personal information under POPIA: bookings, PayFast payments, WhatsApp enquiries and your rights."
+},
+{
+"key": "notfound.01",
+"page": "notfound",
+"group": "This page doesn't exist.",
+"kind": "text",
+"label": "SPAN: ERROR 404",
+"default": "ERROR 404"
+},
+{
+"key": "notfound.02",
+"page": "notfound",
+"group": "This page doesn't exist.",
+"kind": "html",
+"label": "H1: This page doesn't exist.",
+"default": "This page <span style=\"color:var(--gold-light)\">doesn't exist.</span>"
+},
+{
+"key": "notfound.03",
+"page": "notfound",
+"group": "This page doesn't exist.",
+"kind": "text",
+"label": "P: The page may have moved. Head back home or jump…",
+"default": "The page may have moved. Head back home or jump straight to what you were looking for."
+},
+{
+"key": "notfound.04",
+"page": "notfound",
+"group": "This page doesn't exist.",
+"kind": "text",
+"label": "A: Back to Home",
+"default": "Back to Home"
+},
+{
+"key": "notfound.05",
+"page": "notfound",
+"group": "This page doesn't exist.",
+"kind": "text",
+"label": "A: Tattoos",
+"default": "Tattoos"
+},
+{
+"key": "notfound.06",
+"page": "notfound",
+"group": "This page doesn't exist.",
+"kind": "text",
+"label": "A: Piercings",
+"default": "Piercings"
+},
+{
+"key": "notfound.07",
+"page": "notfound",
+"group": "This page doesn't exist.",
+"kind": "text",
+"label": "A: Beauty",
+"default": "Beauty"
+},
+{
+"key": "seo.notfound.title",
+"page": "notfound",
+"group": "Google / browser tab (SEO)",
+"kind": "seo",
+"label": "Page title (browser tab and Google)",
+"default": "Page Not Found | Concepto Ink"
+}
+]
+}

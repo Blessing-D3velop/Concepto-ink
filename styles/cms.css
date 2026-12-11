@@ -1,0 +1,3 @@
+/* Hides page content for a moment on a visitor's very first load, so old text never flashes before the latest content arrives. */
+main, .footer { transition: opacity .25s ease; }
+html.ci-wait main, html.ci-wait .footer { opacity: 0; }

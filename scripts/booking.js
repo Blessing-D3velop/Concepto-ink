@@ -50,6 +50,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
     if (!form) return;
 
+    function feeText() { return "R" + String((window.CI && window.CI.fee) || 200); }
+    function waNumber() { return (window.CI && window.CI.whatsapp) || PAYFAST_CONFIG.WHATSAPP_NUMBER; }
+
     form.addEventListener("submit", async function (e) {
 
         e.preventDefault();
@@ -125,9 +128,10 @@ document.addEventListener("DOMContentLoaded", function () {
 
             payfastForm.method = "POST";
 
-            payfastForm.action = PAYFAST_CONFIG.SANDBOX
+            // The server tells us whether to use PayFast live or sandbox.
+            payfastForm.action = result.action || (PAYFAST_CONFIG.SANDBOX
                 ? "https://sandbox.payfast.co.za/eng/process"
-                : "https://www.payfast.co.za/eng/process";
+                : "https://www.payfast.co.za/eng/process");
 
             Object.keys(result.fields).forEach(function (key) {
 
@@ -187,11 +191,11 @@ document.addEventListener("DOMContentLoaded", function () {
                 "I'd like to enquire about booking:\n" +
                 chosenService + "\n\n" +
                 (name ? "My name is " + name + ".\n" : "") +
-                "Please let me know the available dates and how the R200 booking fee works. Thank you!";
+                "Please let me know the available dates and how the " + feeText() + " booking fee works. Thank you!";
 
             waLink.href =
                 "https://wa.me/" +
-                PAYFAST_CONFIG.WHATSAPP_NUMBER +
+                waNumber() +
                 "?text=" +
                 encodeURIComponent(message);
 

@@ -1,211 +1,79 @@
+// POST /api/create-booking-payment
+// Saves the booking request in Supabase (status "pending"), reads the booking fee from the
+// admin Settings, and returns the signed PayFast fields. The browser then posts them to PayFast.
+const { supabaseAdmin, signature, pfHost, cleanCell, readJson, str } = require('./_lib');
 
-/* =========================================================
-   CONCEPTO INK — PAYFAST SERVERLESS PAYMENT API
-   Vercel Node.js Function
-   Supports www and non-www domains.
-========================================================= */
-
-const crypto = require("crypto");
-
-const ALLOWED_ORIGINS = [
-    "https://concepto-ink.com",
-    "https://www.concepto-ink.com",
-    "https://conceptoink.co.za",
-    "https://www.conceptoink.co.za"
+const DEFAULT_ORIGINS = [
+  'https://concepto-ink.com',
+  'https://www.concepto-ink.com',
+  'https://conceptoink.co.za',
+  'https://www.conceptoink.co.za'
 ];
 
-// PayFast uses PHP-style URL encoding.
-function payfastEncode(value) {
-    return encodeURIComponent(String(value).trim())
-        .replace(/[!'()*~]/g, function (char) {
-            return "%" + char.charCodeAt(0)
-                .toString(16)
-                .toUpperCase();
-        })
-        .replace(/%20/g, "+");
-}
-
-// Generate the official custom integration signature.
-function generateSignature(data, passphrase) {
-
-    let parameterString = "";
-
-    Object.keys(data).forEach(function (key) {
-
-        const value = data[key];
-
-        if (value !== "" && value !== null && value !== undefined) {
-
-            parameterString +=
-                key + "=" + payfastEncode(value) + "&";
-
-        }
-
-    });
-
-    parameterString = parameterString.slice(0, -1);
-
-    if (passphrase) {
-        parameterString +=
-            "&passphrase=" + payfastEncode(passphrase);
-    }
-
-    return crypto
-        .createHash("md5")
-        .update(parameterString)
-        .digest("hex");
-
+function allowedOrigins() {
+  const extra = (process.env.ALLOWED_ORIGINS || '').split(',').map((s) => s.trim()).filter(Boolean);
+  const site = (process.env.SITE_URL || '').replace(/\/$/, '');
+  return DEFAULT_ORIGINS.concat(extra, site ? [site] : []);
 }
 
 module.exports = async function (req, res) {
+  res.setHeader('Cache-Control', 'no-store');
+  if (req.method !== 'POST') return res.status(405).json({ success: false, error: 'Method not allowed.' });
 
-    res.setHeader("Cache-Control", "no-store");
+  const origin = req.headers.origin;
+  if (!allowedOrigins().includes(origin)) return res.status(403).json({ success: false, error: 'Unrecognized website domain.' });
 
-    if (req.method !== "POST") {
-        return res.status(405).json({
-            success: false,
-            error: "Method not allowed."
-        });
-    }
+  const merchantId = (process.env.PAYFAST_MERCHANT_ID || '').trim();
+  const merchantKey = (process.env.PAYFAST_MERCHANT_KEY || '').trim();
+  const passphrase = process.env.PAYFAST_PASSPHRASE || '';
+  if (!merchantId || !merchantKey) return res.status(500).json({ success: false, error: 'PayFast credentials are missing from Vercel.' });
 
-    // Only accept requests from the two Concepto Ink domains.
-    const origin = req.headers.origin;
+  try {
+    const body = readJson(req);
+    const first = str(body.first_name, 100), last = str(body.last_name, 100);
+    const email = str(body.email, 100), phone = str(body.phone, 100);
+    const service = str(body.service || 'General enquiry', 255), notes = str(body.notes, 255);
+    const type = ['tattoo', 'piercing', 'beauty'].includes(body.booking_type) ? body.booking_type : 'tattoo';
 
-    if (!ALLOWED_ORIGINS.includes(origin)) {
-        return res.status(403).json({
-            success: false,
-            error: "Unrecognized website domain."
-        });
-    }
+    if (!first || !last || !email) return res.status(400).json({ success: false, error: 'Please provide your name and email.' });
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return res.status(400).json({ success: false, error: 'Invalid email address.' });
 
-    const merchantId = process.env.PAYFAST_MERCHANT_ID;
-    const merchantKey = process.env.PAYFAST_MERCHANT_KEY;
-    const passphrase = process.env.PAYFAST_PASSPHRASE || "";
+    const db = supabaseAdmin();
 
-    if (!merchantId || !merchantKey) {
-        return res.status(500).json({
-            success: false,
-            error: "PayFast credentials are missing from Vercel."
-        });
-    }
+    // booking fee comes from Admin > Settings (falls back to R200)
+    let fee = 200;
+    const { data: row } = await db.from('ci_settings').select('value').eq('key', 'booking_fee').maybeSingle();
+    const f = parseFloat(row && row.value);
+    if (f > 0) fee = f;
 
-    if (!/^\d{8}$/.test(merchantId.trim())) {
-        return res.status(500).json({
-            success: false,
-            error: "Invalid PayFast Merchant ID."
-        });
-    }
+    const { data: booking, error } = await db.from('ci_bookings').insert({
+      first_name: first, last_name: last, email, phone, service, notes, booking_type: type, fee, status: 'pending'
+    }).select('id').single();
+    if (error) throw error;
 
-    try {
+    const itemDescription = (service + (notes ? ' | Notes: ' + notes : '') + (phone ? ' | Cell: ' + phone : '')).slice(0, 255);
+    const data = {
+      merchant_id: merchantId,
+      merchant_key: merchantKey,
+      return_url: origin + '/booking-success.html',
+      cancel_url: origin + '/booking.html',
+      notify_url: origin + '/api/payfast-itn',
+      name_first: first,
+      name_last: last,
+      email_address: email,
+      cell_number: cleanCell(phone),
+      m_payment_id: booking.id,
+      amount: Number(fee).toFixed(2),
+      item_name: 'Concepto Ink Booking Fee',
+      item_description: itemDescription
+    };
+    const fields = {};
+    Object.keys(data).forEach((k) => { if (data[k] !== '' && data[k] != null) fields[k] = data[k]; });
+    fields.signature = signature(fields, passphrase, { skipEmpty: true });
 
-        const body = typeof req.body === "string"
-            ? JSON.parse(req.body)
-            : req.body;
-
-        const firstName = String(body.first_name || "").trim();
-        const lastName = String(body.last_name || "").trim();
-        const email = String(body.email || "").trim();
-        const phone = String(body.phone || "").trim();
-
-        const service = String(
-            body.service || "General enquiry"
-        ).trim();
-
-        const notes = String(body.notes || "").trim();
-
-        if (!firstName || !lastName || !email) {
-            return res.status(400).json({
-                success: false,
-                error: "Please provide your name and email."
-            });
-        }
-
-        if (
-            firstName.length > 100 ||
-            lastName.length > 100 ||
-            email.length > 100 ||
-            phone.length > 100 ||
-            service.length > 255 ||
-            notes.length > 255
-        ) {
-            return res.status(400).json({
-                success: false,
-                error: "One or more booking fields are too long."
-            });
-        }
-
-        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-            return res.status(400).json({
-                success: false,
-                error: "Invalid email address."
-            });
-        }
-
-        const paymentId = "CI-" + crypto.randomUUID();
-
-        const itemDescription = (
-            service +
-            (notes ? " | Notes: " + notes : "") +
-            (phone ? " | Cell: " + phone : "")
-        ).slice(0, 255);
-
-        // Use the domain the customer actually visited.
-        const siteOrigin = origin;
-
-        // Keep fields in PayFast's documented order.
-        const fields = {
-
-            merchant_id: merchantId.trim(),
-
-            merchant_key: merchantKey.trim(),
-
-            return_url:
-                siteOrigin + "/booking-success.html",
-
-            cancel_url:
-                siteOrigin + "/booking.html",
-
-            name_first: firstName,
-
-            name_last: lastName,
-
-            email_address: email,
-
-            cell_number: phone,
-
-            m_payment_id: paymentId,
-
-            amount: "200.00",
-
-            item_name: "Concepto Ink Booking Fee",
-
-            item_description: itemDescription
-
-        };
-
-        // Generate the signature on the server.
-        fields.signature = generateSignature(
-            fields,
-            passphrase
-        );
-
-        return res.status(200).json({
-            success: true,
-            fields: fields
-        });
-
-    } catch (error) {
-
-        console.error(
-            "Concepto Ink PayFast API error:",
-            error
-        );
-
-        return res.status(500).json({
-            success: false,
-            error: "Unable to prepare your payment."
-        });
-
-    }
-
+    return res.status(200).json({ success: true, action: `https://${pfHost()}/eng/process`, fields });
+  } catch (err) {
+    console.error('Concepto Ink PayFast API error:', err);
+    return res.status(500).json({ success: false, error: 'Unable to prepare your payment.' });
+  }
 };

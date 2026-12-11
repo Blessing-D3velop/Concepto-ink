@@ -1,7 +1,8 @@
 /* =========================================================
    CONCEPTO INK — COMBINED GALLERY JS
-   Filters the grid by category and powers the lightbox,
-   which always cycles the full filtered set.
+   Filters the grid by category and powers the lightbox.
+   Works with photos that are loaded from the admin dashboard
+   (cms.js calls CIGallery.refresh() after it draws them).
 ========================================================= */
 
 document.addEventListener("DOMContentLoaded", function () {
@@ -11,23 +12,22 @@ document.addEventListener("DOMContentLoaded", function () {
     if (!grid || !lightbox) return;
 
     var filterButtons = document.querySelectorAll(".gallery-filter");
-    var allItems = Array.from(grid.querySelectorAll(".gallery-item"));
-
     var lightboxImg = lightbox.querySelector(".gallery-lightbox-stage img");
     var counter = lightbox.querySelector(".gallery-counter");
     var closeBtn = lightbox.querySelector(".gallery-lightbox-close");
     var prevBtn = lightbox.querySelector(".gallery-lightbox-prev");
     var nextBtn = lightbox.querySelector(".gallery-lightbox-next");
 
-    var visibleItems = allItems.slice();
+    var currentFilter = "all";
     var currentIndex = 0;
 
+    function allItems() { return Array.from(grid.querySelectorAll(".gallery-item")); }
+    function visibleItems() { return allItems().filter(function (i) { return !i.classList.contains("hidden"); }); }
+
     function applyFilter(category) {
-        visibleItems = [];
-        allItems.forEach(function (item, i) {
-            var match = category === "all" || item.dataset.category === category;
-            item.classList.toggle("hidden", !match);
-            if (match) visibleItems.push(item);
+        currentFilter = category;
+        allItems().forEach(function (item) {
+            item.classList.toggle("hidden", !(category === "all" || item.dataset.category === category));
         });
     }
 
@@ -40,13 +40,15 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
     function show(index) {
-        currentIndex = (index + visibleItems.length) % visibleItems.length;
-        var img = visibleItems[currentIndex].querySelector("img");
+        var items = visibleItems();
+        if (!items.length) return;
+        currentIndex = (index + items.length) % items.length;
+        var img = items[currentIndex].querySelector("img");
         lightboxImg.style.opacity = "0";
         setTimeout(function () {
             lightboxImg.src = img.src;
             lightboxImg.alt = img.alt;
-            counter.textContent = (currentIndex + 1) + " / " + visibleItems.length;
+            counter.textContent = (currentIndex + 1) + " / " + items.length;
             lightboxImg.style.opacity = "1";
         }, 100);
     }
@@ -65,7 +67,7 @@ document.addEventListener("DOMContentLoaded", function () {
     grid.addEventListener("click", function (e) {
         var item = e.target.closest(".gallery-item");
         if (!item || item.classList.contains("hidden")) return;
-        var index = visibleItems.indexOf(item);
+        var index = visibleItems().indexOf(item);
         if (index === -1) return;
         open(index);
     });
@@ -95,4 +97,6 @@ document.addEventListener("DOMContentLoaded", function () {
         if (dx < -50) show(currentIndex + 1);
         if (dx > 50) show(currentIndex - 1);
     }, { passive: true });
+
+    window.CIGallery = { refresh: function () { applyFilter(currentFilter); } };
 });

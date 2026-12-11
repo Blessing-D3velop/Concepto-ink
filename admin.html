@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Concepto Ink | Admin</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div class="login" id="login">
+    <form class="login-card" id="loginForm">
+        <img src="images/logo.jpeg" alt="Concepto Ink" class="login-logo">
+        <span class="eyebrow">OWNER LOGIN</span>
+        <h1>Admin <span>Dashboard</span></h1>
+        <label>Email<input type="email" id="loginEmail" autocomplete="username" required></label>
+        <label>Password<input type="password" id="loginPassword" autocomplete="current-password" required></label>
+        <p class="form-error" id="loginError" role="alert"></p>
+        <button class="btn btn-solid" type="submit" id="loginBtn">Sign in</button>
+    </form>
+</div>
+
+<!-- APP -->
+<div class="app" id="app" hidden>
+    <aside class="side" id="side">
+        <div class="side-brand"><img src="images/logo.jpeg" alt=""><span>Concepto Ink<small>Admin</small></span></div>
+        <nav id="nav">
+            <button data-tab="dashboard"><i class="fa-solid fa-gauge"></i> Dashboard</button>
+            <button data-tab="bookings"><i class="fa-solid fa-calendar-check"></i> Bookings <b class="badge" id="bkBadge" hidden>0</b></button>
+            <div class="nav-label">WEBSITE CONTENT</div>
+            <button data-tab="services"><i class="fa-solid fa-tags"></i> Prices &amp; Services</button>
+            <button data-tab="gallery"><i class="fa-solid fa-images"></i> Gallery</button>
+            <button data-tab="faqs"><i class="fa-solid fa-circle-question"></i> FAQs</button>
+            <button data-tab="aftercare"><i class="fa-solid fa-hand-sparkles"></i> Tattoo Aftercare</button>
+            <button data-tab="text"><i class="fa-solid fa-pen-to-square"></i> Page Text &amp; Photos</button>
+            <button data-tab="legal"><i class="fa-solid fa-file-contract"></i> Policy Pages</button>
+            <div class="nav-label">BUSINESS</div>
+            <button data-tab="settings"><i class="fa-solid fa-gear"></i> Business Settings</button>
+        </nav>
+        <div class="side-foot">
+            <a href="index.html" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> View website</a>
+            <button id="signOut"><i class="fa-solid fa-right-from-bracket"></i> Sign out</button>
+        </div>
+    </aside>
+    <div class="body">
+        <header class="top">
+            <button id="menuBtn" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+            <h2 id="pageTitle">Dashboard</h2>
+        </header>
+        <main id="view"></main>
+    </div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<datalist id="faIcons">
+    <option value="fa-pen-nib"><option value="fa-clock"><option value="fa-palette"><option value="fa-wand-magic-sparkles">
+    <option value="fa-eye"><option value="fa-kiss-wink-heart"><option value="fa-ear-listen"><option value="fa-face-smile">
+    <option value="fa-user"><option value="fa-star"><option value="fa-gem"><option value="fa-heart"><option value="fa-droplet">
+    <option value="fa-hand-sparkles"><option value="fa-ban"><option value="fa-sun"><option value="fa-water"><option value="fa-shirt">
+    <option value="fa-shield-halved"><option value="fa-syringe"><option value="fa-spa"><option value="fa-scissors"><option value="fa-fire">
+    <option value="fa-bolt"><option value="fa-crown"><option value="fa-feather"><option value="fa-paintbrush"><option value="fa-camera">
+    <option value="fa-calendar-check"><option value="fa-gift"><option value="fa-circle-info"><option value="fa-leaf"><option value="fa-moon">
+</datalist>
+
+<script src="scripts/vendor/supabase.js"></script>
+<script src="config.local.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
